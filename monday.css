@@ -1,0 +1,58 @@
+*{
+    box-sizing: border-box;
+    padding:0;
+    margin:0;
+
+}
+/* .container{
+    background-color: brown;
+    gap:10px;
+    height: 400px;
+    display: flex;
+    justify-content: end;
+    align-items:end;
+}
+.box {
+    background-color: lightslategray;
+    color : white;
+    text-align: center;
+    padding: 10px;
+} */
+
+.flex-container,
+.flex-item-2{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 10px;
+
+}
+.flex-container{
+    padding:12px;
+    box-shadow: 0px 4px 6px -2px gray;
+    position: fixed;;
+    width:100%;
+    background-color: white;
+}
+.building{
+    background-image: url("https://www.w3schools.com/w3images/architect.jpg");
+    height:100vh;
+    background-position:center center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    display:flex;
+    align-items: center;
+    justify-content: center;
+    margin:0px 8px;
+}
+.building > p {
+    color:white;
+    font-size:24px;
+    word-spacing: 10px;
+}
+.building > p > span{
+    display: inline-block;
+    font-weight: bold;
+    background-color: rgba(0,0,0,0.8);
+    padding: 8px;
+}
